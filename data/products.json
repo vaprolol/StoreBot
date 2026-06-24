@@ -1,0 +1,92 @@
+[
+  {
+    "id": "phone_1",
+    "category_id": "phones",
+    "title": "iPhone 16 Pro Max",
+    "description": "Флагманский смартфон Apple с чипом A18 Pro, титановым корпусом и 48-Мп камерой. Поддержка Apple Intelligence.",
+    "price": 149990,
+    "photo_url": null,
+    "photo_file_id": null
+  },
+  {
+    "id": "phone_2",
+    "category_id": "phones",
+    "title": "Samsung Galaxy S25 Ultra",
+    "description": "Мощнейший Android-смартфон с S Pen, 200-Мп камерой и экраном Dynamic AMOLED 2X.",
+    "price": 139990,
+    "photo_url": null,
+    "photo_file_id": null
+  },
+  {
+    "id": "phone_3",
+    "category_id": "phones",
+    "title": "Xiaomi 14 Pro",
+    "description": "Флагман Xiaomi с Leica оптикой, Snapdragon 8 Gen 3 и быстрой зарядкой 120W.",
+    "price": 89990,
+    "photo_url": null,
+    "photo_file_id": null
+  },
+  {
+    "id": "phone_4",
+    "category_id": "phones",
+    "title": "Google Pixel 9 Pro",
+    "description": "Чистейший Android с лучшей камерой на рынке и эксклюзивными функциями ИИ от Google.",
+    "price": 99990,
+    "photo_url": null,
+    "photo_file_id": null
+  },
+  {
+    "id": "laptop_1",
+    "category_id": "laptops",
+    "title": "MacBook Pro 16\" M4 Max",
+    "description": "Ноутбук для профессионалов: чип M4 Max, до 128 ГБ памяти, 36 часов работы.",
+    "price": 349990,
+    "photo_url": null,
+    "photo_file_id": null
+  },
+  {
+    "id": "laptop_2",
+    "category_id": "laptops",
+    "title": "ASUS ROG Zephyrus G16",
+    "description": "Игровой ноутбук с RTX 5090, OLED 240 Гц и системой охлаждения с жидким металлом.",
+    "price": 259990,
+    "photo_url": null,
+    "photo_file_id": null
+  },
+  {
+    "id": "laptop_3",
+    "category_id": "laptops",
+    "title": "Dell XPS 16",
+    "description": "Премиум ультрабук с OLED-дисплеем 4K+, корпусом из алюминия и стекла.",
+    "price": 199990,
+    "photo_url": null,
+    "photo_file_id": null
+  },
+  {
+    "id": "headphone_1",
+    "category_id": "headphones",
+    "title": "AirPods Max 2",
+    "description": "Полноразмерные наушники Apple с активным шумоподавлением и пространственным аудио.",
+    "price": 69990,
+    "photo_url": null,
+    "photo_file_id": null
+  },
+  {
+    "id": "headphone_2",
+    "category_id": "headphones",
+    "title": "Sony WH-1000XM6",
+    "description": "Лучшее шумоподавление в мире, 40 часов работы, Hi-Res Audio.",
+    "price": 39990,
+    "photo_url": null,
+    "photo_file_id": null
+  },
+  {
+    "id": "headphone_3",
+    "category_id": "headphones",
+    "title": "AirPods Pro 3",
+    "description": "Беспроводные наушники с адаптивным шумоподавлением и чипом H3.",
+    "price": 29990,
+    "photo_url": null,
+    "photo_file_id": null
+  }
+]

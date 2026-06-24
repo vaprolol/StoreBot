@@ -1,0 +1,8 @@
+[
+  { "id": "phones", "name": "Телефоны", "emoji": "📱" },
+  { "id": "laptops", "name": "Ноутбуки", "emoji": "💻" },
+  { "id": "headphones", "name": "Наушники", "emoji": "🎧" },
+  { "id": "tablets", "name": "Планшеты", "emoji": "📟" },
+  { "id": "smartwatches", "name": "Часы", "emoji": "⌚" },
+  { "id": "accessories", "name": "Аксессуары", "emoji": "🔌" }
+]
